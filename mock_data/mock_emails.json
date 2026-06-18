@@ -1,0 +1,23 @@
+[
+  {
+    "id": "msg_001",
+    "from": "client.tech@example.com",
+    "subject": "Content request: Eco-friendly gift boxes for tech companies",
+    "body": "Hi team, we just launched our new customized eco-friendly gift boxes designed specifically for tech companies. Could you write a blog post and a LinkedIn update announcing this launch? Please highlight the sustainable materials, the customization options for corporate branding, and why this is a great alternative for corporate gifting this quarter. Thanks!",
+    "received_at": "2026-06-10T09:15:00Z"
+  },
+  {
+    "id": "msg_002",
+    "from": "partnerships@example.com",
+    "subject": "Need a product description - Bamboo desk organizer set",
+    "body": "We'd like a short product description for our new bamboo desk organizer gift set, aimed at HR managers looking for employee appreciation gifts. Please keep the tone warm and professional.",
+    "received_at": "2026-06-11T14:02:00Z"
+  },
+  {
+    "id": "msg_003",
+    "from": "marketing@example.com",
+    "subject": "LinkedIn post for holiday gifting campaign",
+    "body": "Can you draft a LinkedIn post promoting our holiday corporate gifting campaign? We want to mention free customization, fast shipping, and our new sustainable packaging line.",
+    "received_at": "2026-06-12T11:47:00Z"
+  }
+]
